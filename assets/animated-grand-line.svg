@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="170" viewBox="0 0 1000 170">
+<defs><linearGradient id="o" x2="0" y2="1"><stop stop-color="#152e58"/><stop offset="1" stop-color="#061021"/></linearGradient></defs>
+<style>
+.w1{animation:flow 7s linear infinite}.w2{animation:back 10s linear infinite}.boat{animation:rock 3s ease-in-out infinite;transform-origin:785px 87px}.spark{animation:flash 4s ease-in-out infinite alternate}
+@keyframes flow{to{transform:translateX(-100px)}}@keyframes back{to{transform:translateX(100px)}}@keyframes rock{50%{transform:translateY(-8px) rotate(3deg)}}@keyframes flash{to{opacity:.15}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1000" height="170" fill="url(#o)"/>
+<g fill="#dcb66b" font-family="Georgia,serif" text-anchor="middle"><text x="340" y="48" font-size="30" font-weight="bold">THE GRAND LINE AWAITS</text><text x="340" y="76" font-size="15" letter-spacing="3">PARTH VIJ  •  CYBER PIRATE</text><text x="340" y="107" fill="#f0e2c5" font-size="15">The adventure continues...  ☠</text></g>
+<g class="spark" fill="#dcb66b"><circle cx="72" cy="35" r="3"/><circle cx="910" cy="28" r="3"/><circle cx="580" cy="26" r="2"/></g>
+<g class="boat"><path d="M701 111 L872 111 835 145 733 145Z" fill="#a55e32" stroke="#e2b466" stroke-width="3"/><path d="M786 18 V112" stroke="#d5b37c" stroke-width="6"/><path d="M779 25 Q705 63 779 104Z" fill="#f5e8c9" stroke="#b5824b" stroke-width="2"/><path d="M794 35 Q852 65 794 104Z" fill="#f5e8c9" stroke="#b5824b" stroke-width="2"/><path d="M786 17 L829 28 786 37Z" fill="#bc273c"/><circle cx="787" cy="70" r="10" fill="#cf3346"/><text x="787" y="75" font-size="11" text-anchor="middle" fill="white" font-weight="bold">P</text></g>
+<g fill="none" stroke="#67b0df" stroke-width="2" opacity=".7"><path class="w1" d="M-100 132 Q-50 116 0 132 T100 132 T200 132 T300 132 T400 132 T500 132 T600 132 T700 132 T800 132 T900 132 T1000 132 T1100 132"/><path class="w2" d="M-100 151 Q-50 136 0 151 T100 151 T200 151 T300 151 T400 151 T500 151 T600 151 T700 151 T800 151 T900 151 T1000 151 T1100 151"/></g>
+</svg>
